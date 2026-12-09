@@ -1,3 +1,4 @@
+'
 import express from 'express';
 import dotenv from 'dotenv';
 import cors from 'cors';
@@ -18,7 +19,7 @@ dotenv.config({ quiet: true });
 const app = express();
 
 // CORS configuration for cookie-based auth with frontend
-const allowedOrigin = process.env.FRONTEND_URL || 'http://localhost:5173';
+const allowedOrigin = process.env.FRONTEND_URL || 'https://pulseworks-frontend-three.vercel.app/login';
 app.use(
   cors({
     origin: allowedOrigin,
