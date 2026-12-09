@@ -1,0 +1,3 @@
+# Keep uploads folder tracked while ignoring uploaded files
+*
+!.gitkeep
